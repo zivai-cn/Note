@@ -19,9 +19,12 @@ library是文件包含的器件库。扩展名：.olb
 快捷键：
 （1）P：Place Part。如果相应的器件库没有加载，可以手动打开文件夹添加。找不到器件，可以在下面的搜索框搜索。
 ![](assets/cadance相关软件的使用操作/file-20261207155339059.png)
-（2）H和V：V：上下镜像，H左右镜像。
-（3）G：Place Ground。
-![](assets/cadance相关软件的使用操作/file-20261207160019400.png)
-![](assets/cadance相关软件的使用操作/file-20261207160030969.png)
-![](assets/cadance相关软件的使用操作/file-20261207160513714.png)（网络标签）
-![](assets/cadance相关软件的使用操作/file-20261207160709445.png)（总线）
+（2）H和V：V：上下镜像，H左右镜像。  
+（3）G：Place Ground。  
+![](assets/cadance相关软件的使用操作/file-20261207160019400.png)  
+![](assets/cadance相关软件的使用操作/file-20261207160030969.png)  
+![](assets/cadance相关软件的使用操作/file-20261207160513714.png)（网络标签）  
+![](assets/cadance相关软件的使用操作/file-20261207160709445.png)  （总线前端）  
+![](assets/cadance相关软件的使用操作/file-20261207160826530.png)（总线末端）  
+命名规范：  
+![](assets/cadance相关软件的使用操作/file-20261207160919222.png)
