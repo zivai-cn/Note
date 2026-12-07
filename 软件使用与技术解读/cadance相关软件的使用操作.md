@@ -8,7 +8,10 @@
 文件结构：
 ![](assets/cadance相关软件的使用操作/file-20261207155043643.png)
 schematic下包含page（页面）。
-library是文件包含的器件库。扩展名：.olb
+library是文件包含的器件库。扩展名：.olb  
+
+页面大小：options-schematic page properties。
+
 
 自动吸附的设置：
 ![](assets/cadance相关软件的使用操作/file-20261207155727432.png)
