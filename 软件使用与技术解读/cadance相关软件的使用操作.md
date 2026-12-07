@@ -24,3 +24,4 @@ library是文件包含的器件库。扩展名：.olb
 ![](assets/cadance相关软件的使用操作/file-20261207160019400.png)
 ![](assets/cadance相关软件的使用操作/file-20261207160030969.png)
 ![](assets/cadance相关软件的使用操作/file-20261207160513714.png)（网络标签）
+![](assets/cadance相关软件的使用操作/file-20261207160709445.png)（总线）
