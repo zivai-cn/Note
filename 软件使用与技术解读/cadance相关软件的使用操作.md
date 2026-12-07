@@ -28,4 +28,5 @@ library是文件包含的器件库。扩展名：.olb
 ![](assets/cadance相关软件的使用操作/file-20261207160826530.png)（总线末端）  
 命名规范：  
 ![](assets/cadance相关软件的使用操作/file-20261207160919222.png)
-![](assets/cadance相关软件的使用操作/file-20261207161148216.png)连接符号。R键旋转。
+![](assets/cadance相关软件的使用操作/file-20261207161148216.png)连接符号。R键旋转。该标识具备跨页能力。且具备导线命名的最高优先级。  
+![](assets/cadance相关软件的使用操作/file-20261207161459616.png)
